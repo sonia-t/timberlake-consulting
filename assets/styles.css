@@ -429,6 +429,21 @@ body.page-catalog {
   margin-bottom: 0;
 }
 
+.layout-a .catalog-band-bullets {
+  margin: 0 0 0.35rem;
+  padding-left: 1.25rem;
+  color: var(--pdf-black);
+}
+
+.layout-a .catalog-band-bullets li {
+  margin-bottom: 0.45rem;
+  line-height: 1.55;
+}
+
+.layout-a .catalog-band-bullets li:last-child {
+  margin-bottom: 0;
+}
+
 .resume-copy-sep {
   color: var(--muted);
   font-weight: 400;
